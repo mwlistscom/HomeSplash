@@ -9,7 +9,7 @@ Landing page with statistics about your server.
  * Custom CSS 
 
 ## Requirements
-Linux, macOS, or Windows web server, and PHP 8+
+Linux, or Windows web server, and PHP 8+
 This was only tested on Linux, please create Issue for any changes
 
 ## Installation
